@@ -1,6 +1,5 @@
 # FSM Generator
-
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+<img width="1897" height="871" alt="image" src="https://github.com/user-attachments/assets/ba19b778-c4eb-46ce-b742-c4a30ccbfd04" />
 
 FSM Generator is a web application that allows you to generate finite state machines (FSM) / Deterministic Finite Automata (DFA) from regular expressions. You can generate random regular expressions to test the application.
 
@@ -15,11 +14,7 @@ FSM Generator was developed using pure JavaScript and HTML, with the following l
 - [Viz](https://github.com/mdaines/viz.js/): a JavaScript library for rendering Graphviz graphs.
 - [Noam](https://github.com/izuzak/noam): a JavaScript library for working with formal languages, grammars, and automata.
 
-## Getting Started
+## Credits
 
-To run the app, simply visit the following link: https://ralo-dev.github.io/FSM-Generator/
+This project uses ideas and inspiration from [FSM Generator by Ralo](https://ralo-dev.github.io/FSM-Generator/).
 
-
-## License
-
-This project is licensed under the GNU General Public License v3.0. See the [LICENSE](https://github.com/ralo-dev/FSM-Generator/blob/main/LICENSE) file for details.
